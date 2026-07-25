@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "author": "Dr Myo Myint Oo",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-arduino-uno", "id": "uno", "top": 48.6, "left": 9, "attrs": {} },
+    { "type": "wokwi-hc-sr04", "id": "ultrasonic1", "top": -104.1, "left": 91.9, "attrs": {} }
+  ],
+  "connections": [
+    [ "ultrasonic1:VCC", "uno:5V", "red", [ "v19.2", "h-192", "v278.4", "h201.6" ] ],
+    [ "ultrasonic1:TRIG", "uno:5", "green", [ "v38.4", "h28.4" ] ],
+    [ "ultrasonic1:ECHO", "uno:6", "green", [ "v48", "h18.4" ] ],
+    [ "ultrasonic1:GND", "uno:GND.3", "black", [ "v19.2", "h123.6", "v259.2", "h-115.2" ] ]
+  ],
+  "dependencies": {}
+}
